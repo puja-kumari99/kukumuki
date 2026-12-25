@@ -55,6 +55,16 @@ class CityModel
         'gst-consultant-in-hyderabad'                       => 'gst-registration',
         'llp-registration-in-hyderabad'                     => 'business-registration',
         'private-limited-company-registration-in-hyderabad' => 'business-registration',
+        'chartered-accountant-in-hyderabad'                 => 'accounting-bookkeeping',
+        'chartered-accountant-firms-in-hyderabad'           => 'accounting-bookkeeping',
+        'ca-firms-in-hyderabad'                             => 'accounting-bookkeeping',
+        'gst-registration-near-me'                          => 'gst-registration',
+        'gst-for-house-registration-in-hyderabad'          => 'gst-registration',
+        'ca-companies-in-hyderabad'                         => 'accounting-bookkeeping',
+        'ca-firms-in-ameerpet-hyderabad'                    => 'accounting-bookkeeping',
+        'ca-firms-in-banjara-hills-hyderabad'               => 'accounting-bookkeeping',
+        'ca-firms-in-madhapur-hyderabad'                    => 'accounting-bookkeeping',
+        'cost-accountant-in-hyderabad'                      => 'accounting-bookkeeping',
     ];
 
     public static function landingFile(string $slug): string

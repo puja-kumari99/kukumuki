@@ -83,7 +83,6 @@ foreach (array_keys(\Modules\Locations\Models\CityModel::landingPages()) as $lan
     $routes->get($landingSlug, '\Modules\Locations\Controllers\Locations::landing/' . $landingSlug);
 }
 $routes->addRedirect('ca-in-hyderabad', 'ca-services-in-hyderabad', 301);
-$routes->addRedirect('ca-firms-in-hyderabad', 'ca-services-in-hyderabad', 301);
 $routes->addRedirect('pvt-ltd-company-registration-in-hyderabad', 'private-limited-company-registration-in-hyderabad', 301);
 
 // XML sitemap of the public pages (a static public/sitemap.xml written from admin > Sitemap is served first by the web server)

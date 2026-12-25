@@ -57,6 +57,16 @@ $labels  = [
     'gst-consultant-in-hyderabad'                       => 'GST consultant in Hyderabad',
     'llp-registration-in-hyderabad'                     => 'LLP registration in Hyderabad',
     'private-limited-company-registration-in-hyderabad' => 'Pvt Ltd company registration in Hyderabad',
+    'chartered-accountant-in-hyderabad'                 => 'Chartered accountant in Hyderabad',
+    'chartered-accountant-firms-in-hyderabad'           => 'Chartered accountant firms in Hyderabad',
+    'ca-firms-in-hyderabad'                             => 'CA firms in Hyderabad',
+    'gst-registration-near-me'                          => 'GST registration near me',
+    'gst-for-house-registration-in-hyderabad'           => 'GST for house registration in Hyderabad',
+    'ca-companies-in-hyderabad'                         => 'CA companies in Hyderabad',
+    'ca-firms-in-ameerpet-hyderabad'                    => 'CA firms in Ameerpet',
+    'ca-firms-in-banjara-hills-hyderabad'               => 'CA firms in Banjara Hills',
+    'ca-firms-in-madhapur-hyderabad'                    => 'CA firms in Madhapur',
+    'cost-accountant-in-hyderabad'                      => 'Cost accountant in Hyderabad',
 ];
 foreach (array_keys(CityModel::landingPages()) as $other) {
     if ($other !== $slug) {
