@@ -67,6 +67,12 @@ $labels  = [
     'ca-firms-in-banjara-hills-hyderabad'               => 'CA firms in Banjara Hills',
     'ca-firms-in-madhapur-hyderabad'                    => 'CA firms in Madhapur',
     'cost-accountant-in-hyderabad'                      => 'Cost accountant in Hyderabad',
+    'chartered-accountants-in-secunderabad'             => 'Chartered accountants in Secunderabad',
+    'gst-registration-charges-in-hyderabad'             => 'GST registration charges in Hyderabad',
+    'llc-registration'                                  => 'LLC registration',
+    'big-four-accounting-firms'                         => 'Big Four accounting firms',
+    'food-licence-registration-in-hyderabad'            => 'Food licence registration in Hyderabad',
+    'labour-licence-registration-in-hyderabad'          => 'Labour licence registration in Hyderabad',
 ];
 foreach (array_keys(CityModel::landingPages()) as $other) {
     if ($other !== $slug) {

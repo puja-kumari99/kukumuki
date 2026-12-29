@@ -65,6 +65,12 @@ class CityModel
         'ca-firms-in-banjara-hills-hyderabad'               => 'accounting-bookkeeping',
         'ca-firms-in-madhapur-hyderabad'                    => 'accounting-bookkeeping',
         'cost-accountant-in-hyderabad'                      => 'accounting-bookkeeping',
+        'chartered-accountants-in-secunderabad'         => 'accounting-bookkeeping',
+        'gst-registration-charges-in-hyderabad'          => 'gst-registration',
+        'llc-registration'                               => 'business-registration',
+        'big-four-accounting-firms'                      => 'accounting-bookkeeping',
+        'food-licence-registration-in-hyderabad'         => 'business-registration',
+        'labour-licence-registration-in-hyderabad'       => 'business-registration',
     ];
 
     public static function landingFile(string $slug): string
